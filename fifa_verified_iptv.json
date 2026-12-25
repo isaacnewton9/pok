@@ -1,0 +1,48 @@
+{
+  "generatedAt": "2026-06-24T12:14:10.501252+00:00",
+  "source": "extracted_iptv.m3u",
+  "channels": [
+    {
+      "title": "Argentina vs Algeria - FIFA World Cup (Highlight - AQ)",
+      "groupTitle": "FIFA WC26 Highlights",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgOQce9PONQwxui8dp7tYmd3uuQro9Lj1YMlZTDIkCejQmDpPQ4dqP4t5g&s=10",
+      "url": "https://iris-vod.zee5.com/in-house/highlights/hls/inhousetranscoder/SPORTS_VOD/FIFA_2026/TOCH/long_clips/17062026/en/ARG_Vs_ALG_Extended_Highlights_FIFA_World_Cup_2026/ARG_Vs_ALG_Extended_Highlights_FIFA_World_Cup_2026_en_e7cd61887ddc7652ea2cdf6757a1e907/index-connected.m3u8",
+      "headers": {}
+    },
+    {
+      "title": "Brazil vs Morocco Highlights | FIFA World Cup 2026 (Z5 - AQ)",
+      "groupTitle": "FIFA WC26 Highlights",
+      "logo": "https://i.ytimg.com/vi/qCWm9ki7VUg/hq720.jpg?v=6a2d09a6&sqp=CJzEt9EG-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLA24rjs_ValoqV4Xfxu6ixRgkeNKA",
+      "url": "https://iris-vod.zee5.com/in-house/highlights/hls/inhousetranscoder/SPORTS_VOD/FIFA_2026/TOCH/long_clips/14062026/en/BRA_Vs_MAR_Extended_Highlights_FIFA_World_Cup_2026/BRA_Vs_MAR_Extended_Highlights_FIFA_World_Cup_2026_en_fe6248fe3037af3f7325338f1ffde986/index-connected.m3u8",
+      "headers": {}
+    },
+    {
+      "title": "Portugal vs DR Congo highlight (ZEE5 - AQ)",
+      "groupTitle": "FIFA WC26 Highlights",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVZkFS8OsTYOzPtvV0XL4XmeG7s_58tFqi0ZD2O-uACA&s=10",
+      "url": "https://iris-vod.zee5.com/in-house/highlights/hls/inhousetranscoder/SPORTS_VOD/FIFA_2026/TOCH/long_clips/17062026/en/REV_POR_Vs_COD_Highlights_FIFA_World_Cup_2026/REV_POR_Vs_COD_Highlights_FIFA_World_Cup_2026_en_a2a84b6f1d3b7e9ee100d6e0e4fb0827/index-connected.m3u8",
+      "headers": {}
+    },
+    {
+      "title": "CAZE TV (FHD)",
+      "groupTitle": "FIFA World Cup 2026",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSthGvBzSM_T_8v-BCDZFsedZ0eCGL3V7FdSIfsnP_Mjg&s=10",
+      "url": "https://dfr80qz435crc.cloudfront.net/MNOP/Amagi/Caze/Caze_TV_BR/1080p-vtt/index.m3u8",
+      "headers": {}
+    },
+    {
+      "title": "TELEMUNDO  (TELEMUNDO HD)",
+      "groupTitle": "FIFA World Cup 2026",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-5NYC-h9IbOETCMu427Bry_pO1pMoOBt3ZoQCFSHiN4nwcHoIVSWzmPg&s=10",
+      "url": "https://nbculocallive.akamaized.net/hls/live/2037499/puertorico/stream1/master.m3u8",
+      "headers": {}
+    },
+    {
+      "title": "Unite8 Sports (Unite8 Sports S2)",
+      "groupTitle": "FIFA World Cup 2026",
+      "logo": "https://images.t2online.in/cdn-cgi/image/width=1200,quality=70/https://apis.t2online.in/getImageStream/6431/1780677070776.jpg",
+      "url": "http://starhub.pro/live/farhat-3379/67897-913379/741567.ts",
+      "headers": {}
+    }
+  ]
+}
